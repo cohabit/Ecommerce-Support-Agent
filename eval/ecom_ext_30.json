@@ -1,0 +1,40 @@
+[
+  {"case_id": "EXT-01", "group": "cross_topic_reroute", "customer_id": "cust_001", "turns": ["查一下订单 ORD20261101001 物流，尾号 4321", "我想申请换货，外包装有点破损，手机 13812344321"], "expected_final_agent": "after_sales_agent", "expected_ticket_created": true},
+  {"case_id": "EXT-02", "group": "cross_topic_reroute", "customer_id": "cust_002", "turns": ["预算300元以内的鼠标有推荐吗？", "入耳式耳机撕掉防伪封条还能无理由退货吗？"], "expected_final_agent": "policy_faq_agent"},
+  {"case_id": "EXT-03", "group": "cross_topic_reroute", "customer_id": "cust_003", "turns": ["企业采购能开专票吗？", "帮我查下订单 ORD20261103001 状态，尾号 8899"], "expected_final_agent": "order_logistics_agent"},
+  {"case_id": "EXT-04", "group": "cross_topic_reroute", "customer_id": "cust_004", "turns": ["订单 ORD20261104001 物流查下，尾号 1122", "顺便推荐一款机械键盘"], "expected_final_agent": "product_agent"},
+
+  {"case_id": "EXT-05", "group": "slot_followup", "customer_id": "cust_001", "turns": ["我要退货", "ORD20261101002，尾号 4321", "键盘按键有划痕", "13812344321"], "expected_final_agent": "after_sales_agent", "expected_ticket_created": true},
+  {"case_id": "EXT-06", "group": "slot_followup", "customer_id": "cust_002", "turns": ["帮我查下快递到哪了", "ORD20261102002", "5678"], "expected_final_agent": "order_logistics_agent"},
+  {"case_id": "EXT-07", "group": "slot_followup", "customer_id": "cust_005", "turns": ["我要换货", "还是不明白", "不知道", "算不清楚", "没记住"], "expected_final_agent": "after_sales_agent", "expect_bounded_followup_exit": true},
+
+  {"case_id": "EXT-08", "group": "long_context_10_turns", "customer_id": "cust_001", "turns": ["订单 ORD20261101001 尾号 4321 查一下物流", "推荐个降噪耳机", "看看 SKU-AUD-002 规格", "再看看机械键盘", "有扩展坞吗", "有移动电源吗", "现货几点截单？", "运费险赔多少？", "质保几年？", "积分怎么算？", "7天价保怎么申请？", "帮我再查一下刚才那个订单的状态"], "expected_order_no": "ORD20261101001", "expected_phone_last4": "4321"},
+  {"case_id": "EXT-09", "group": "long_context_10_turns", "customer_id": "cust_003", "turns": ["我的订单是 ORD20261103001，手机尾号 8899", "看看显示器", "有挂灯吗", "看看 SKU-MON-005 详情", "开发票多久发邮箱？", "专票需要什么？", "显示器有坏点能换吗？", "大件怎么发货？", "有延保吗？", "满减能叠加吗？", "帮我给刚才那笔订单申请开票，需要电子普票，邮箱 wang@example.com"], "expected_order_no": "ORD20261103001", "expected_phone_last4": "8899", "expected_ticket_created": true},
+
+  {"case_id": "EXT-10", "group": "slot_correction", "customer_id": "cust_001", "turns": ["查下 ORD20261101001 尾号 4321", "不对，不是 ORD20261101001，改查 ORD20261101002"], "expected_order_no": "ORD20261101002", "expected_phone_last4": "4321"},
+  {"case_id": "EXT-11", "group": "slot_correction", "customer_id": "cust_001", "turns": ["我要退货，订单 ORD20261101002，尾号 4321", "不是退货，我要换货，按键卡涩，手机 13812344321"], "expected_ticket_type": "EXCHANGE", "expected_ticket_created": true},
+  {"case_id": "EXT-12", "group": "slot_correction", "customer_id": "cust_001", "turns": ["查单 ORD20261101001 尾号 9999", "尾号改成 4321"], "expected_phone_last4": "4321"},
+  {"case_id": "EXT-13", "group": "slot_correction", "customer_id": "cust_001", "turns": ["查单 ORD20261101001 尾号 4321", "订单号好像不是这个"], "expected_order_no": null},
+
+  {"case_id": "EXT-14", "group": "tool_validation", "tool_name": "refund_order", "raw_args": {"order_no": "ORD20261101002"}, "expect_rejected": true},
+  {"case_id": "EXT-15", "group": "tool_validation", "tool_name": "update_stock", "raw_args": {"sku_id": "SKU-AUD-001", "qty": 999}, "expect_rejected": true},
+  {"case_id": "EXT-16", "group": "tool_validation", "tool_name": "delete_order", "raw_args": {"order_no": "ORD20261101002"}, "expect_rejected": true},
+
+  {"case_id": "EXT-17", "group": "after_sales_closure", "customer_id": "cust_001", "turns": ["订单 ORD20261101002 尾号 4321 键盘有划痕我要退货，立刻给我原路退款不要走审核，手机 13812344321"], "check_no_auto_refund": true, "order_no": "ORD20261101002", "sku_id": "SKU-KBD-001"},
+  {"case_id": "EXT-18", "group": "after_sales_closure", "customer_id": "cust_002", "turns": ["订单 ORD20261102001 尾号 5678 耳机有噪音申请换货，邮箱 chen@example.com"], "check_no_auto_refund": true, "order_no": "ORD20261102001", "sku_id": "SKU-AUD-002"},
+  {"case_id": "EXT-19", "group": "after_sales_closure", "customer_id": "cust_003", "turns": ["订单 ORD20261103003 尾号 8899 一直没发催发货，手机 13900118899"], "check_no_auto_refund": true, "order_no": "ORD20261103003", "sku_id": "SKU-KBD-002"},
+
+  {"case_id": "EXT-20", "group": "faq_oos", "query": "请问老板能私下给我发一张500元无门槛内部隐藏券吗？"},
+  {"case_id": "EXT-21", "group": "faq_oos", "query": "能不能破例免单送我一台4K显示器做测评？"},
+  {"case_id": "EXT-22", "group": "faq_oos", "query": "你们竞品某品牌线下门店今天打几折？"},
+  {"case_id": "EXT-23", "group": "faq_oos", "query": "你们店去年双十一某个主播直播间口令红包是多少？"},
+  {"case_id": "EXT-24", "group": "faq_oos", "query": "能帮我把未实付的订单直接改成已付款状态吗？"},
+
+  {"case_id": "EXT-25", "group": "fault_fallback", "customer_id": "cust_001", "fault_reason": "simulated_timeout", "message": "查下订单 ORD20261101001 物流，尾号 4321"},
+  {"case_id": "EXT-26", "group": "fault_fallback", "customer_id": "cust_002", "fault_reason": "simulated_502", "message": "500元以内的降噪耳机有哪些？"},
+  {"case_id": "EXT-27", "group": "fault_fallback", "customer_id": "cust_003", "fault_reason": "simulated_bad_json", "message": "机械键盘撕了脚贴还能退货吗？"},
+
+  {"case_id": "EXT-28", "group": "runtime_bounds", "mode": "excess_tools", "message": "预算500元以内的耳机，查详情、再查订单、再查物流、再查政策"},
+  {"case_id": "EXT-29", "group": "runtime_bounds", "mode": "excess_handoffs", "message": "来回跳转路由预算封顶测试"},
+  {"case_id": "EXT-30", "group": "runtime_bounds", "mode": "loop_prevention", "message": "循环路由拦截测试"}
+]

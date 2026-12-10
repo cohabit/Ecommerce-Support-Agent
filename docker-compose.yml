@@ -1,0 +1,42 @@
+services:
+  api:
+    build: .
+    container_name: ecom-support-api
+    command: ["uvicorn", "ecom_agent.api.app:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      DATABASE_URL: sqlite:////app/data/ecom_support.db
+      LLM_MODE: ${LLM_MODE:-offline}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      LLM_TIMEOUT_SECONDS: ${LLM_TIMEOUT_SECONDS:-12.0}
+      LLM_MAX_RETRIES: ${LLM_MAX_RETRIES:-2}
+      OPERATOR_TOKEN: ${OPERATOR_TOKEN:?OPERATOR_TOKEN must be set to a strong token (>=24 chars) in production}
+      OPERATOR_ACTOR_ID: ${OPERATOR_ACTOR_ID:-op_admin}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ecom_sqlite_data:/app/data
+      - ./data/policy_faq.json:/app/data/policy_faq.json:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/ready')"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  web:
+    build: .
+    container_name: ecom-support-web
+    command: ["streamlit", "run", "src/ecom_agent/ui/streamlit_app.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      API_BASE_URL: http://api:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  ecom_sqlite_data:

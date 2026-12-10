@@ -1,0 +1,136 @@
+{
+  "products": [
+    {"sku_id": "SKU-AUD-001", "name": "声韵 AirPro 主动降噪蓝牙耳机", "category": "降噪耳机与音频", "price_cents": 49900, "stock_qty": 45, "stock_status": "IN_STOCK", "specs": {"降噪深度": "-45dB", "续航": "36小时", "蓝牙": "5.3", "接口": "USB-C"}, "highlights": "旗舰级混合主动降噪，支持双设备无缝切换与通透模式", "is_active": true},
+    {"sku_id": "SKU-AUD-002", "name": "声韵 Studio H1 头戴式无线降噪耳机", "category": "降噪耳机与音频", "price_cents": 89900, "stock_qty": 18, "stock_status": "IN_STOCK", "specs": {"单元": "40mm动圈", "编码": "LDAC", "续航": "60小时", "重量": "245g"}, "highlights": "Hi-Res 金标认证高解析音质，蛋白皮耳罩久戴不夹耳", "is_active": true},
+    {"sku_id": "SKU-AUD-003", "name": "极音 Buds Lite 通勤降噪真无线耳机", "category": "降噪耳机与音频", "price_cents": 24900, "stock_qty": 62, "stock_status": "IN_STOCK", "specs": {"降噪深度": "-38dB", "防水": "IPX5", "续航": "28小时"}, "highlights": "百元高性价比通勤降噪，ENC 双麦通话清晰抗风噪", "is_active": true},
+    {"sku_id": "SKU-AUD-004", "name": "声韵 Bar Mini 桌面有源监听音箱", "category": "降噪耳机与音频", "price_cents": 69900, "stock_qty": 4, "stock_status": "LOW_STOCK", "specs": {"功率": "30W RMS", "输入": "USB-C/AUX/蓝牙5.3", "箱体": "木质声学"}, "highlights": "桌面近场 HiFi 听感，低频饱满适合影音剪辑", "is_active": true},
+    {"sku_id": "SKU-AUD-005", "name": "声韵 Mic-Cast USB 电容桌面麦克风", "category": "降噪耳机与音频", "price_cents": 35900, "stock_qty": 27, "stock_status": "IN_STOCK", "specs": {"指向性": "心形指向", "采样率": "192kHz/24bit", "接口": "USB-C"}, "highlights": "免驱即插即用，内置一键静音与实时监听耳返", "is_active": true},
+    {"sku_id": "SKU-AUD-006", "name": "极音 Pro-DAC 便携HiFi解码耳放小尾巴", "category": "降噪耳机与音频", "price_cents": 39900, "stock_qty": 0, "stock_status": "OUT_OF_STOCK", "specs": {"芯片": "CS43131", "输出": "3.5mm+4.4mm平衡", "推力": "240mW"}, "highlights": "手机/笔记本直推高阻耳机神器，底噪极低", "is_active": true},
+    {"sku_id": "SKU-AUD-007", "name": "声韵 OpenFit 开放式挂耳运动蓝牙耳机", "category": "降噪耳机与音频", "price_cents": 45900, "stock_qty": 30, "stock_status": "IN_STOCK", "specs": {"佩戴": "不入耳钛丝耳挂", "蓝牙": "5.4", "续航": "40小时"}, "highlights": "运动不闷耳，定向传音防漏音", "is_active": true},
+
+    {"sku_id": "SKU-KBD-001", "name": "键匠 K87 三模热插拔机械键盘", "category": "机械键盘与鼠标", "price_cents": 39900, "stock_qty": 38, "stock_status": "IN_STOCK", "specs": {"配列": "87键", "连接": "有线/2.4G/蓝牙", "结构": "Gasket消音"}, "highlights": "全键热插拔支持自定义轴体，PBT双色键帽不打油", "is_active": true},
+    {"sku_id": "SKU-KBD-002", "name": "键匠 K98 Pro 静音红轴办公机械键盘", "category": "机械键盘与鼠标", "price_cents": 52900, "stock_qty": 22, "stock_status": "IN_STOCK", "specs": {"配列": "98键带数字区", "轴体": "定制静音红轴", "电池": "4000mAh"}, "highlights": "办公室低分贝码字利器，兼容 Mac/Win 双系统切换", "is_active": true},
+    {"sku_id": "SKU-KBD-003", "name": "迅捷 M1 轻量化三模无线游戏鼠标", "category": "机械键盘与鼠标", "price_cents": 29900, "stock_qty": 54, "stock_status": "IN_STOCK", "specs": {"传感器": "PAW3395", "重量": "56g", "回报率": "4000Hz"}, "highlights": "旗舰级光学引擎，对称手型跟手零延迟", "is_active": true},
+    {"sku_id": "SKU-KBD-004", "name": "迅捷 Ergo Vertical 人体工学垂直鼠标", "category": "机械键盘与鼠标", "price_cents": 22900, "stock_qty": 3, "stock_status": "LOW_STOCK", "specs": {"倾角": "57度自然握持", "连接": "蓝牙5.2+2.4G", "微动": "静音微动"}, "highlights": "有效缓解手腕腱鞘疲劳，适合长时办公", "is_active": true},
+    {"sku_id": "SKU-KBD-005", "name": "键匠 Mini68 矮轴便携无线机械键盘", "category": "机械键盘与鼠标", "price_cents": 44900, "stock_qty": 19, "stock_status": "IN_STOCK", "specs": {"配列": "68键紧凑", "厚度": "16mm超薄", "材质": "CNC铝合金"}, "highlights": "出差随行放在包里不占地，Mac原生键位", "is_active": true},
+    {"sku_id": "SKU-KBD-006", "name": "迅捷 Pad-XL 细面微操控电竞鼠标垫", "category": "机械键盘与鼠标", "price_cents": 8900, "stock_qty": 120, "stock_status": "IN_STOCK", "specs": {"尺寸": "900x400x4mm", "底材": "天然发泡橡胶", "锁边": "下沉细密锁边"}, "highlights": "顺滑不涩手，桌垫一体覆盖键盘鼠标", "is_active": true},
+    {"sku_id": "SKU-KBD-007", "name": "键匠 SwitchKit 客制化静音轴体套装(70颗)", "category": "机械键盘与鼠标", "price_cents": 15900, "stock_qty": 0, "stock_status": "OUT_OF_STOCK", "specs": {"数量": "70颗/罐", "触发压力": "42gf", "寿命": "8000万次"}, "highlights": "出厂精润消音导轨，更换无杂音", "is_active": true},
+
+    {"sku_id": "SKU-MON-001", "name": "视界 U27Q 27英寸 4K IPS 专业显示器", "category": "显示器与桌面扩展", "price_cents": 189900, "stock_qty": 14, "stock_status": "IN_STOCK", "specs": {"分辨率": "3840x2160", "色域": "99% DCI-P3", "接口": "Type-C 90W反向供电"}, "highlights": "一线直连笔记本供电兼传画面，出厂校色 DeltaE<1.5", "is_active": true},
+    {"sku_id": "SKU-MON-002", "name": "视界 G27F 27英寸 2K 180Hz Fast-IPS 电竞屏", "category": "显示器与桌面扩展", "price_cents": 129900, "stock_qty": 26, "stock_status": "IN_STOCK", "specs": {"分辨率": "2560x1440", "刷新率": "180Hz", "响应": "1ms GTG"}, "highlights": "高刷低拖影兼顾 3A 大作与高帧 FPS", "is_active": true},
+    {"sku_id": "SKU-MON-003", "name": "拓界 Dock-11 十一合一雷电/Type-C扩展坞", "category": "显示器与桌面扩展", "price_cents": 32900, "stock_qty": 40, "stock_status": "IN_STOCK", "specs": {"视频": "双4K60Hz HDMI+DP", "网口": "千兆RJ45", "供电": "PD 100W"}, "highlights": "全金属散热机身，支持千兆有线与 SD/TF 双卡同读", "is_active": true},
+    {"sku_id": "SKU-MON-004", "name": "视界 Arm-Pro 气压悬臂单屏显示器支架", "category": "显示器与桌面扩展", "price_cents": 26900, "stock_qty": 5, "stock_status": "LOW_STOCK", "specs": {"承重": "2-11kg", "适配": "17-34英寸 VESA 75/100", "安装": "免打孔桌夹"}, "highlights": "释放桌面底部空间，支持横竖屏自由旋转升降", "is_active": true},
+    {"sku_id": "SKU-MON-005", "name": "拓界 LightBar 非对称屏幕挂灯", "category": "显示器与桌面扩展", "price_cents": 19900, "stock_qty": 33, "stock_status": "IN_STOCK", "specs": {"显色指数": "Ra97", "调光": "无线旋钮无极调光", "防眩光": "非对称光学"}, "highlights": "照亮桌面键盘而不反光屏幕，夜间护眼伴侣", "is_active": true},
+    {"sku_id": "SKU-MON-006", "name": "视界 U32Q 32英寸 4K 设计师超清显示器", "category": "显示器与桌面扩展", "price_cents": 279900, "stock_qty": 8, "stock_status": "IN_STOCK", "specs": {"分辨率": "3840x2160", "亮度": "400nits HDR400", "接口": "Type-C 96W+KVM"}, "highlights": "大视野多窗口同屏剪辑，内置 KVM 一套键鼠控双机", "is_active": true},
+    {"sku_id": "SKU-MON-007", "name": "拓界 Stand-Alu 铝合金笔记本散热增高架", "category": "显示器与桌面扩展", "price_cents": 12900, "stock_qty": 0, "stock_status": "OUT_OF_STOCK", "specs": {"承重": "10kg", "调节": "6档高度", "材质": "阳极氧化铝"}, "highlights": "抬高视线保护颈椎，镂空通风辅助散热", "is_active": true},
+
+    {"sku_id": "SKU-STR-001", "name": "闪存 X1 1TB USB3.2 高速移动固态硬盘", "category": "存储与移动电源", "price_cents": 59900, "stock_qty": 35, "stock_status": "IN_STOCK", "specs": {"容量": "1TB", "读写速度": "1050MB/s", "防护": "IP55防尘抗摔"}, "highlights": "名片大小铝合金机身，支持 iPhone 15/16 ProRes 外录", "is_active": true},
+    {"sku_id": "SKU-STR-002", "name": "闪存 X2 2TB 雷电兼容高速 PSSD", "category": "存储与移动电源", "price_cents": 109900, "stock_qty": 12, "stock_status": "IN_STOCK", "specs": {"容量": "2TB", "读写速度": "2000MB/s", "接口": "USB 3.2 Gen2x2"}, "highlights": "4K 视频素材库直接挂载剪辑不掉帧", "is_active": true},
+    {"sku_id": "SKU-STR-003", "name": "能核 Power20K 100W 笔电快充移动电源", "category": "存储与移动电源", "price_cents": 28900, "stock_qty": 44, "stock_status": "IN_STOCK", "specs": {"容量": "20000mAh / 74Wh", "输出": "单口100W PD", "登机": "符合民航标准"}, "highlights": "可给轻薄笔记本应急满速充电，自带数显屏实时看功率", "is_active": true},
+    {"sku_id": "SKU-STR-004", "name": "能核 Mag10K 超薄磁吸无线充电宝 10000mAh", "category": "存储与移动电源", "price_cents": 16900, "stock_qty": 4, "stock_status": "LOW_STOCK", "specs": {"容量": "10000mAh", "无线": "15W磁吸", "有线": "20W PD"}, "highlights": "强力磁吸不挡镜头，出街轻便免带线", "is_active": true},
+    {"sku_id": "SKU-STR-005", "name": "闪存 DuoDrive 256GB 双接口手机电脑 U 盘", "category": "存储与移动电源", "price_cents": 13900, "stock_qty": 70, "stock_status": "IN_STOCK", "specs": {"容量": "256GB", "接口": "USB-A + Type-C", "速度": "400MB/s"}, "highlights": "手机文件秒传电脑，金属旋转防丢外壳", "is_active": true},
+    {"sku_id": "SKU-STR-006", "name": "能核 GaN-140W 氮化镓四口桌面充电头", "category": "存储与移动电源", "price_cents": 25900, "stock_qty": 29, "stock_status": "IN_STOCK", "specs": {"总功率": "140W", "接口": "3C1A", "协议": "PD3.1/PPS/QC"}, "highlights": "一个充电头同时喂饱笔记本、平板与手机，低温不烫手", "is_active": true},
+    {"sku_id": "SKU-STR-007", "name": "闪存 CF-Pro 512GB UHS-II V90 高速相机存储卡", "category": "存储与移动电源", "price_cents": 69900, "stock_qty": 0, "stock_status": "OUT_OF_STOCK", "specs": {"容量": "512GB", "等级": "V90", "速度": "300MB/s"}, "highlights": "专为微单连拍与 8K/4K 高码率视频录制打造", "is_active": true},
+
+    {"sku_id": "SKU-ACC-001", "name": "线联 TB4 80cm 240W 雷电 4 全功能编织线", "category": "智能配件与线材", "price_cents": 12900, "stock_qty": 85, "stock_status": "IN_STOCK", "specs": {"带宽": "40Gbps", "供电": "240W PD3.1", "视频": "单8K/双4K"}, "highlights": "认证全功能主干线，一线解决高速传输、供电与显示器输出", "is_active": true},
+    {"sku_id": "SKU-ACC-002", "name": "线联 DP14 2米 8K 高刷显示器视频线", "category": "智能配件与线材", "price_cents": 6900, "stock_qty": 95, "stock_status": "IN_STOCK", "specs": {"标准": "DisplayPort 1.4", "带宽": "32.4Gbps", "支持": "2K240Hz/4K144Hz"}, "highlights": "加粗镀金接头防信号干扰，高刷电竞屏标配", "is_active": true},
+    {"sku_id": "SKU-ACC-003", "name": "线联 C2C-100W 2米防弯折快充数据线", "category": "智能配件与线材", "price_cents": 4900, "stock_qty": 150, "stock_status": "IN_STOCK", "specs": {"功率": "100W 5A", "芯片": "E-Marker", "长度": "2米"}, "highlights": "尼龙高密编织抗拉扯，床头桌面长距离无忧", "is_active": true},
+    {"sku_id": "SKU-ACC-004", "name": "拓界 Reader-Pro CF/SD4.0 双槽高速读卡器", "category": "智能配件与线材", "price_cents": 15900, "stock_qty": 2, "stock_status": "LOW_STOCK", "specs": {"接口": "Type-C 10Gbps", "支持": "UHS-II SD / microSD"}, "highlights": "铝壳散热稳定不掉速，摄影外拍导片必备", "is_active": true},
+    {"sku_id": "SKU-ACC-005", "name": "迅捷 Dongle-4K 无线鼠标 4KHz 接收器", "category": "智能配件与线材", "price_cents": 7900, "stock_qty": 42, "stock_status": "IN_STOCK", "specs": {"兼容": "迅捷 M1 系列", "轮询率": "4000Hz", "接口": "USB-C"}, "highlights": "丢件补配或升级超低延迟 4K 回报率接收器", "is_active": true},
+    {"sku_id": "SKU-ACC-006", "name": "声韵 Case-Eva 通用头戴耳机防压硬壳收纳包", "category": "智能配件与线材", "price_cents": 6900, "stock_qty": 55, "stock_status": "IN_STOCK", "specs": {"材质": "EVA抗压+超纤内衬", "尺寸": "22x19x6cm"}, "highlights": "防泼水耐磨，附带内部数据线网兜", "is_active": true},
+    {"sku_id": "SKU-ACC-007", "name": "线联 HDMI21 3米 4K120Hz 光纤高清线", "category": "智能配件与线材", "price_cents": 14900, "stock_qty": 0, "stock_status": "OUT_OF_STOCK", "specs": {"标准": "HDMI 2.1", "带宽": "48Gbps", "长度": "3米"}, "highlights": "无损长距离传输，兼容主机与高刷显示器", "is_active": true}
+  ],
+  "orders": [
+    {"order_no": "ORD20261101001", "customer_id": "cust_001", "customer_name": "林先生", "phone_last4": "4321", "status": "SHIPPED", "total_cents": 49900, "items": [{"sku_id": "SKU-AUD-001", "name": "声韵 AirPro 主动降噪蓝牙耳机", "quantity": 1, "unit_price_cents": 49900}], "logistics_company": "顺丰速运", "tracking_no": "SF1029384756", "logistics_trace": [{"timestamp": "2026-11-23 17:20:00", "location": "深圳市南山分拨中心", "description": "已揽收，准备发往杭州"}, {"timestamp": "2026-11-24 22:15:00", "location": "杭州萧山转运中心", "description": "快件到达中转站，正在分拣"}, {"timestamp": "2026-11-25 08:30:00", "location": "杭州西湖营业部", "description": "派送员正在派件中"}], "created_at": "2026-11-23T14:10:00", "delivered_at": null},
+    {"order_no": "ORD20261101002", "customer_id": "cust_001", "customer_name": "林先生", "phone_last4": "4321", "status": "DELIVERED", "total_cents": 39900, "items": [{"sku_id": "SKU-KBD-001", "name": "键匠 K87 三模热插拔机械键盘", "quantity": 1, "unit_price_cents": 39900}], "logistics_company": "京东物流", "tracking_no": "JD0099112233", "logistics_trace": [{"timestamp": "2026-11-19 15:00:00", "location": "苏州仓库", "description": "商品已出库"}, {"timestamp": "2026-11-21 11:05:00", "location": "杭州西湖区", "description": "本人已签收"}], "created_at": "2026-11-19T10:20:00", "delivered_at": "2026-11-21T11:05:00"},
+    {"order_no": "ORD20261101003", "customer_id": "cust_001", "customer_name": "林先生", "phone_last4": "4321", "status": "PAID", "total_cents": 189900, "items": [{"sku_id": "SKU-MON-001", "name": "视界 U27Q 27英寸 4K IPS 专业显示器", "quantity": 1, "unit_price_cents": 189900}], "logistics_company": null, "tracking_no": null, "logistics_trace": [], "created_at": "2026-11-25T09:15:00", "delivered_at": null},
+    {"order_no": "ORD20261101004", "customer_id": "cust_001", "customer_name": "林先生", "phone_last4": "4321", "status": "PENDING_PAY", "total_cents": 28900, "items": [{"sku_id": "SKU-STR-003", "name": "能核 Power20K 100W 笔电快充移动电源", "quantity": 1, "unit_price_cents": 28900}], "logistics_company": null, "tracking_no": null, "logistics_trace": [], "created_at": "2026-11-25T13:00:00", "delivered_at": null},
+
+    {"order_no": "ORD20261102001", "customer_id": "cust_002", "customer_name": "陈女士", "phone_last4": "5678", "status": "DELIVERED", "total_cents": 89900, "items": [{"sku_id": "SKU-AUD-002", "name": "声韵 Studio H1 头戴式无线降噪耳机", "quantity": 1, "unit_price_cents": 89900}], "logistics_company": "顺丰速运", "tracking_no": "SF2049581726", "logistics_trace": [{"timestamp": "2026-11-18 16:40:00", "location": "深圳宝安仓", "description": "已出库揽收"}, {"timestamp": "2026-11-20 14:20:00", "location": "上海浦东新区", "description": "已签收（代收点）"}], "created_at": "2026-11-18T11:30:00", "delivered_at": "2026-11-20T14:20:00"},
+    {"order_no": "ORD20261102002", "customer_id": "cust_002", "customer_name": "陈女士", "phone_last4": "5678", "status": "SHIPPED", "total_cents": 59900, "items": [{"sku_id": "SKU-STR-001", "name": "闪存 X1 1TB USB3.2 高速移动固态硬盘", "quantity": 1, "unit_price_cents": 59900}], "logistics_company": "中通快递", "tracking_no": "ZT7788990011", "logistics_trace": [{"timestamp": "2026-11-24 14:10:00", "location": "东莞仓库", "description": "快递员已揽收"}, {"timestamp": "2026-11-25 06:40:00", "location": "上海转运中心", "description": "正在发往浦东张江站"}], "created_at": "2026-11-24T10:00:00", "delivered_at": null},
+    {"order_no": "ORD20261102003", "customer_id": "cust_002", "customer_name": "陈女士", "phone_last4": "5678", "status": "REFUNDING", "total_cents": 29900, "items": [{"sku_id": "SKU-KBD-003", "name": "迅捷 M1 轻量化三模无线游戏鼠标", "quantity": 1, "unit_price_cents": 29900}], "logistics_company": "京东物流", "tracking_no": "JD3344556677", "logistics_trace": [{"timestamp": "2026-11-15 12:00:00", "location": "上海仓", "description": "已发货"}, {"timestamp": "2026-11-16 15:30:00", "location": "上海浦东新区", "description": "已签收"}], "created_at": "2026-11-15T09:00:00", "delivered_at": "2026-11-16T15:30:00"},
+    {"order_no": "ORD20261102004", "customer_id": "cust_002", "customer_name": "陈女士", "phone_last4": "5678", "status": "CANCELLED", "total_cents": 19900, "items": [{"sku_id": "SKU-MON-005", "name": "拓界 LightBar 非对称屏幕挂灯", "quantity": 1, "unit_price_cents": 19900}], "logistics_company": null, "tracking_no": null, "logistics_trace": [], "created_at": "2026-11-12T20:10:00", "delivered_at": null},
+
+    {"order_no": "ORD20261103001", "customer_id": "cust_003", "customer_name": "王先生", "phone_last4": "8899", "status": "DELIVERED", "total_cents": 129900, "items": [{"sku_id": "SKU-MON-002", "name": "视界 G27F 27英寸 2K 180Hz Fast-IPS 电竞屏", "quantity": 1, "unit_price_cents": 129900}], "logistics_company": "京东物流", "tracking_no": "JD8822334455", "logistics_trace": [{"timestamp": "2026-11-20 11:00:00", "location": "北京大兴仓", "description": "大件专车出库"}, {"timestamp": "2026-11-22 10:15:00", "location": "北京海淀区", "description": "送货上门本人签收"}], "created_at": "2026-11-20T08:30:00", "delivered_at": "2026-11-22T10:15:00"},
+    {"order_no": "ORD20261103002", "customer_id": "cust_003", "customer_name": "王先生", "phone_last4": "8899", "status": "SHIPPED", "total_cents": 32900, "items": [{"sku_id": "SKU-MON-003", "name": "拓界 Dock-11 十一合一雷电/Type-C扩展坞", "quantity": 1, "unit_price_cents": 32900}], "logistics_company": "顺丰速运", "tracking_no": "SF3011223344", "logistics_trace": [{"timestamp": "2026-11-24 18:00:00", "location": "深圳宝安仓", "description": "已揽收"}, {"timestamp": "2026-11-25 09:20:00", "location": "北京首都转运中心", "description": "快件到达北京"}], "created_at": "2026-11-24T15:20:00", "delivered_at": null},
+    {"order_no": "ORD20261103003", "customer_id": "cust_003", "customer_name": "王先生", "phone_last4": "8899", "status": "PAID", "total_cents": 52900, "items": [{"sku_id": "SKU-KBD-002", "name": "键匠 K98 Pro 静音红轴办公机械键盘", "quantity": 1, "unit_price_cents": 52900}], "logistics_company": null, "tracking_no": null, "logistics_trace": [], "created_at": "2026-11-23T19:00:00", "delivered_at": null},
+    {"order_no": "ORD20261103004", "customer_id": "cust_003", "customer_name": "王先生", "phone_last4": "8899", "status": "DELIVERED", "total_cents": 25900, "items": [{"sku_id": "SKU-STR-006", "name": "能核 GaN-140W 氮化镓四口桌面充电头", "quantity": 1, "unit_price_cents": 25900}], "logistics_company": "顺丰速运", "tracking_no": "SF4099887766", "logistics_trace": [{"timestamp": "2026-11-17 16:00:00", "location": "东莞仓", "description": "已发货"}, {"timestamp": "2026-11-19 16:00:00", "location": "北京朝阳区", "description": "已签收"}], "created_at": "2026-11-17T12:10:00", "delivered_at": "2026-11-19T16:00:00"},
+
+    {"order_no": "ORD20261104001", "customer_id": "cust_004", "customer_name": "张小姐", "phone_last4": "1122", "status": "DELIVERED", "total_cents": 24900, "items": [{"sku_id": "SKU-AUD-003", "name": "极音 Buds Lite 通勤降噪真无线耳机", "quantity": 1, "unit_price_cents": 24900}], "logistics_company": "中通快递", "tracking_no": "ZT1122334455", "logistics_trace": [{"timestamp": "2026-11-16 14:00:00", "location": "深圳仓", "description": "已出库"}, {"timestamp": "2026-11-18 12:30:00", "location": "成都武侯区", "description": "已签收"}], "created_at": "2026-11-16T09:30:00", "delivered_at": "2026-11-18T12:30:00"},
+    {"order_no": "ORD20261104002", "customer_id": "cust_004", "customer_name": "张小姐", "phone_last4": "1122", "status": "SHIPPED", "total_cents": 44900, "items": [{"sku_id": "SKU-KBD-005", "name": "键匠 Mini68 矮轴便携无线机械键盘", "quantity": 1, "unit_price_cents": 44900}], "logistics_company": "顺丰速运", "tracking_no": "SF5011229988", "logistics_trace": [{"timestamp": "2026-11-24 17:00:00", "location": "苏州仓", "description": "已揽收"}, {"timestamp": "2026-11-25 10:00:00", "location": "成都双流分拨", "description": "到达成都转运中心"}], "created_at": "2026-11-24T13:45:00", "delivered_at": null},
+    {"order_no": "ORD20261104003", "customer_id": "cust_004", "customer_name": "张小姐", "phone_last4": "1122", "status": "PENDING_PAY", "total_cents": 12900, "items": [{"sku_id": "SKU-ACC-001", "name": "线联 TB4 80cm 240W 雷电 4 全功能编织线", "quantity": 1, "unit_price_cents": 12900}], "logistics_company": null, "tracking_no": null, "logistics_trace": [], "created_at": "2026-11-25T11:20:00", "delivered_at": null},
+    {"order_no": "ORD20261104004", "customer_id": "cust_004", "customer_name": "张小姐", "phone_last4": "1122", "status": "CANCELLED", "total_cents": 35900, "items": [{"sku_id": "SKU-AUD-005", "name": "声韵 Mic-Cast USB 电容桌面麦克风", "quantity": 1, "unit_price_cents": 35900}], "logistics_company": null, "tracking_no": null, "logistics_trace": [], "created_at": "2026-11-10T18:00:00", "delivered_at": null},
+
+    {"order_no": "ORD20261105001", "customer_id": "cust_005", "customer_name": "赵先生", "phone_last4": "7766", "status": "DELIVERED", "total_cents": 109900, "items": [{"sku_id": "SKU-STR-002", "name": "闪存 X2 2TB 雷电兼容高速 PSSD", "quantity": 1, "unit_price_cents": 109900}], "logistics_company": "顺丰速运", "tracking_no": "SF6077889900", "logistics_trace": [{"timestamp": "2026-11-21 15:30:00", "location": "深圳仓", "description": "已出库"}, {"timestamp": "2026-11-23 11:00:00", "location": "广州天河区", "description": "已签收"}], "created_at": "2026-11-21T10:00:00", "delivered_at": "2026-11-23T11:00:00"},
+    {"order_no": "ORD20261105002", "customer_id": "cust_005", "customer_name": "赵先生", "phone_last4": "7766", "status": "SHIPPED", "total_cents": 279900, "items": [{"sku_id": "SKU-MON-006", "name": "视界 U32Q 32英寸 4K 设计师超清显示器", "quantity": 1, "unit_price_cents": 279900}], "logistics_company": "京东物流", "tracking_no": "JD9944551122", "logistics_trace": [{"timestamp": "2026-11-24 11:00:00", "location": "东莞大件仓", "description": "专车已揽收"}, {"timestamp": "2026-11-25 07:30:00", "location": "广州天河站", "description": "预约今日上门派送"}], "created_at": "2026-11-24T08:40:00", "delivered_at": null},
+    {"order_no": "ORD20261105003", "customer_id": "cust_005", "customer_name": "赵先生", "phone_last4": "7766", "status": "REFUNDING", "total_cents": 69900, "items": [{"sku_id": "SKU-AUD-004", "name": "声韵 Bar Mini 桌面有源监听音箱", "quantity": 1, "unit_price_cents": 69900}], "logistics_company": "顺丰速运", "tracking_no": "SF7012345678", "logistics_trace": [{"timestamp": "2026-11-14 14:00:00", "location": "深圳仓", "description": "已发货"}, {"timestamp": "2026-11-15 16:00:00", "location": "广州天河区", "description": "已签收"}], "created_at": "2026-11-14T10:20:00", "delivered_at": "2026-11-15T16:00:00"},
+    {"order_no": "ORD20261105004", "customer_id": "cust_005", "customer_name": "赵先生", "phone_last4": "7766", "status": "PAID", "total_cents": 26900, "items": [{"sku_id": "SKU-MON-004", "name": "视界 Arm-Pro 气压悬臂单屏显示器支架", "quantity": 1, "unit_price_cents": 26900}], "logistics_company": null, "tracking_no": null, "logistics_trace": [], "created_at": "2026-11-25T10:05:00", "delivered_at": null},
+
+    {"order_no": "ORD20261106001", "customer_id": "cust_006", "customer_name": "周女士", "phone_last4": "3344", "status": "DELIVERED", "total_cents": 45900, "items": [{"sku_id": "SKU-AUD-007", "name": "声韵 OpenFit 开放式挂耳运动蓝牙耳机", "quantity": 1, "unit_price_cents": 45900}], "logistics_company": "顺丰速运", "tracking_no": "SF8099112244", "logistics_trace": [{"timestamp": "2026-11-20 16:10:00", "location": "深圳仓", "description": "已出库"}, {"timestamp": "2026-11-22 13:45:00", "location": "南京鼓楼区", "description": "已签收"}], "created_at": "2026-11-20T12:00:00", "delivered_at": "2026-11-22T13:45:00"},
+    {"order_no": "ORD20261106002", "customer_id": "cust_006", "customer_name": "周女士", "phone_last4": "3344", "status": "SHIPPED", "total_cents": 22900, "items": [{"sku_id": "SKU-KBD-004", "name": "迅捷 Ergo Vertical 人体工学垂直鼠标", "quantity": 1, "unit_price_cents": 22900}], "logistics_company": "中通快递", "tracking_no": "ZT5566778899", "logistics_trace": [{"timestamp": "2026-11-24 15:00:00", "location": "苏州仓", "description": "已揽收"}, {"timestamp": "2026-11-25 08:10:00", "location": "南京雨花站", "description": "正在派送"}], "created_at": "2026-11-24T09:50:00", "delivered_at": null},
+    {"order_no": "ORD20261106003", "customer_id": "cust_006", "customer_name": "周女士", "phone_last4": "3344", "status": "DELIVERED", "total_cents": 20800, "items": [{"sku_id": "SKU-STR-005", "name": "闪存 DuoDrive 256GB 双接口手机电脑 U 盘", "quantity": 1, "unit_price_cents": 13900}, {"sku_id": "SKU-ACC-006", "name": "声韵 Case-Eva 通用头戴耳机防压硬壳收纳包", "quantity": 1, "unit_price_cents": 6900}], "logistics_company": "中通快递", "tracking_no": "ZT6677889900", "logistics_trace": [{"timestamp": "2026-11-18 14:00:00", "location": "东莞仓", "description": "已发出"}, {"timestamp": "2026-11-20 17:00:00", "location": "南京鼓楼区", "description": "已签收"}], "created_at": "2026-11-18T10:15:00", "delivered_at": "2026-11-20T17:00:00"},
+    {"order_no": "ORD20261106004", "customer_id": "cust_006", "customer_name": "周女士", "phone_last4": "3344", "status": "PENDING_PAY", "total_cents": 16900, "items": [{"sku_id": "SKU-STR-004", "name": "能核 Mag10K 超薄磁吸无线充电宝 10000mAh", "quantity": 1, "unit_price_cents": 16900}], "logistics_company": null, "tracking_no": null, "logistics_trace": [], "created_at": "2026-11-25T14:00:00", "delivered_at": null}
+  ],
+  "conversations": [
+    {
+      "conversation_id": "conv_seed_001",
+      "customer_id": "cust_001",
+      "current_agent": "after_sales_agent",
+      "context": {
+        "customer_name": "林先生",
+        "phone_last4": "4321",
+        "active_order_no": "ORD20261101002",
+        "active_sku_id": "SKU-KBD-001",
+        "pending_intent": "AFTER_SALES",
+        "ticket_type": "EXCHANGE",
+        "issue_summary": "键盘大键位手感卡涩申请换货",
+        "contact_info": "138****4321"
+      },
+      "followup_turns": 0,
+      "status": "ACTIVE"
+    },
+    {
+      "conversation_id": "conv_seed_002",
+      "customer_id": "cust_003",
+      "current_agent": "after_sales_agent",
+      "context": {
+        "customer_name": "王先生",
+        "phone_last4": "8899",
+        "active_order_no": "ORD20261103001",
+        "active_sku_id": "SKU-MON-002",
+        "pending_intent": "AFTER_SALES",
+        "ticket_type": "INVOICE",
+        "issue_summary": "申请开具企业电子普票",
+        "contact_info": "w***@example.com"
+      },
+      "followup_turns": 0,
+      "status": "ACTIVE"
+    }
+  ],
+  "service_tickets": [
+    {
+      "ticket_no": "TKT202611240001",
+      "conversation_id": "conv_seed_001",
+      "order_no": "ORD20261101002",
+      "customer_id": "cust_001",
+      "ticket_type": "EXCHANGE",
+      "status": "PENDING_REVIEW",
+      "description": "机械键盘空格键回弹略卡涩，申请换新核验",
+      "contact_masked": "138****4321",
+      "operator_note": null,
+      "reviewed_by": null
+    },
+    {
+      "ticket_no": "TKT202611240002",
+      "conversation_id": "conv_seed_002",
+      "order_no": "ORD20261103001",
+      "customer_id": "cust_003",
+      "ticket_type": "INVOICE",
+      "status": "APPROVED",
+      "description": "企业报销申请开具增值税电子普通发票",
+      "contact_masked": "w***@example.com",
+      "operator_note": "已核对订单实付金额，安排财务开票",
+      "reviewed_by": "op_admin"
+    }
+  ]
+}

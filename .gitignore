@@ -1,0 +1,26 @@
+.venv/
+.artifacts/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+dist/
+build/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+.env
+.env.*
+!.env.example
+*.local
+*.log
+*.key
+*.pem
+*.secret*
+
+# Local interview and resume notes
+/docs/PROJECT_STUDY_AND_RESUME.md
